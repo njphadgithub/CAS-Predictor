@@ -1,0 +1,5 @@
+{
+  "name": "CAS Promotion Calculator",
+  "description": "Calculate possible promotion dates and requirements for academic faculty based on joining date and qualifications.",
+  "requestFramePermissions": []
+}
